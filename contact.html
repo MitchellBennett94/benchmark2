@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Aura Automotive</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><span>AURA AUTOMOTIVE</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inventory.html">Inventory</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+      <h1>Contact Us</h1>
+      <p>Send a message, ask about a vehicle, or plan your visit.</p>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+        <div>
+          <div class="section-title"><h2>Dealership <span>Info</span></h2></div>
+          <div class="info-list">
+            <div class="info-item"><div><strong>Address</strong><p>1200 Auto Boulevard, Springfield, IL 62701</p></div></div>
+            <div class="info-item"><div><strong>Phone</strong><p>(555) 842-7700</p></div></div>
+            <div class="info-item"><div><strong>Email</strong><p>sales@auraautomotive.com</p></div></div>
+            <div class="info-item"><div><strong>Hours</strong><p>Mon-Sat: 9 AM - 7 PM<br>Sun: 11 AM - 5 PM</p></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="section-title"><h2>Send a <span>Message</span></h2></div>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name <span class="req">*</span></label>
+                <input id="name" class="form-control" type="text" />
+                <div id="nameErr" class="field-error">Enter your name.</div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="req">*</span></label>
+                <input id="email" class="form-control" type="email" />
+                <div id="emailErr" class="field-error">Enter a valid email.</div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input id="phone" class="form-control" type="tel" />
+              <div id="phoneErr" class="field-error">Invalid phone number.</div>
+            </div>
+            <div class="form-group">
+              <label for="topic">Topic</label>
+              <select id="topic" class="form-control">
+                <option>General Question</option>
+                <option>Vehicle Availability</option>
+                <option>Trade-In</option>
+                <option>Financing</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" class="form-control"></textarea>
+              <div id="messageErr" class="field-error">Message is too short.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Aura Automotive Copyright 2026</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
